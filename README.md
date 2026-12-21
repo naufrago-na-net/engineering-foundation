@@ -8,6 +8,8 @@ This repository is currently being prepared for its initial open-source release.
 
 Source code distribution and community contributions are not yet open.
 
+Temporary contribution check.
+
 ## Maintainer
 
 TeschDev
